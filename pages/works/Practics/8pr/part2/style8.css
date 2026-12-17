@@ -45,14 +45,14 @@
   padding: 14px 18px;
 }
 
-.logo-box {
+.logobox {
   display: flex;
   align-items: center;
   gap: 10px;
   margin-bottom: 12px;
 }
 
-.logo-mark {
+.logomark {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -64,16 +64,14 @@
   border-radius: 4px;
 }
 
-.site-name {
+.sitename {
   font-family: 'Roboto', sans-serif;
   font-size: 22px;
   font-weight: 700;
   color: #111111;
 }
 
-/* Поддержка обоих вариантов класса (menu__list и menu_list) */
-.menu__list,
-.menu_list {
+.menulist{
   list-style: none;
   margin: 0;
   padding: 0;
@@ -108,20 +106,20 @@
   margin-bottom: 18px;
 }
 
-.card_title {
+.cardtitle {
   font-size: 22px;
   font-weight: 700;
   margin-bottom: 12px;
   color: #111111;
 }
 
-.card_text {
+.cardtext {
   font-size: 13px;
   line-height: 1.45;
   margin-bottom: 10px;
 }
 
-.card_img {
+.cardimg {
   float: left;
   width: 220px;
   height: auto;
@@ -129,54 +127,24 @@
   border: 1px solid #cccccc;
 }
 
-.card_footer {
+.card_ooter {
   clear: both;
   text-align: right;
 }
 
-.page .card_more {
+.page .cardmore {
   font-size: 13px;
   color: #1a38d8;
   text-decoration: none;
 }
 
-.page .card_more:hover {
+.page .cardmore:hover {
   text-decoration: underline;
 }
 
-.info-strip {
-  border: 1px solid #888888;
-  background-color: #ffffff;
-  padding: 14px 18px;
-  margin-bottom: 18px;
-}
 
-.info-strip_title {
-  font-size: 16px;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
 
-/* Поддержка обоих вариантов класса (info-strip_tags и info-strip__tags) */
-.info-strip_tags,
-.info-strip__tags {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.info-strip_tag {
-  padding: 4px 10px;
-  font-size: 13px;
-  background-color: #f0f0f0;
-  border: 1px solid #cccccc;
-  border-radius: 3px;
-}
-
-.menu--bottom {
+.menubottom {
   margin-bottom: 0;
 }
 
