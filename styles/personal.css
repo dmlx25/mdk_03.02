@@ -126,4 +126,7 @@ dialog{
     max-width: 460px;
     box-sizing: border-box;
   }
+  content{
+    display:Flex;
+  }
 }
