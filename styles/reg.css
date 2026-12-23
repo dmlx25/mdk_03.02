@@ -54,3 +54,16 @@ p {
     width: auto; 
     margin: 0;
 }
+.vazhno{
+    background-color: rgba(94, 12, 12); ;
+    color:white;
+    border-radius: 5px;
+    border-bottom: 4px solid rgba(0, 0, 0, 0.5);
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2px;
+    padding: 10px;
+    width: 92%;     
+    max-width: 400px;  
+    max-height: 80px;
+}

@@ -24,6 +24,7 @@
         </nav>
 </header>
 <main>
+    
     <form class="content"> <!--блок регистрации-->
         <div class="input">
             <h1> Регистрация</h1>
@@ -41,6 +42,23 @@
             <input type="submit" value="Войти" class="baton">
         </div>
     </form>
+    <style>
+  .dismiss-toggle { display: none; }
+  .dismiss-toggle:checked + details { display: none; }
+</style>
+   <details class="vazhno" open>
+  <summary>Важная информация</summary>
+  <p>При регистрации на нашем сайте вы автоматически соглашаетесь с политикой сайта</p>
+  <button type="button" class="dismiss">Убрать</button>
+</details >
+<!--js сделан с помощью ии, так как я не знаю JS -->
+<script> 
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".dismiss");
+    if (!btn) return;
+    btn.closest("details")?.remove();
+  });
+</script>
 </main>
 <Footer>
     <div class="footermain">
