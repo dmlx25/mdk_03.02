@@ -1,164 +1,116 @@
 body {
-    margin: 20px;
-    font-family: Arial, sans-serif;
-}
-
-.line li,
-.blocks div {
-    width: 50px;
-    height: 50px;
-    text-align: center;
-    line-height: 50px;
-    margin-right: 20px;
+    background: #d2d3c9;
+    color: #000000;
 }
 
 .line {
     list-style: none;
     padding: 0;
-    margin: 0 0 20px 0;
+}
+.line li {
+    display: inline-block; /* как блок, но инлайн*/
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    background: #ffc0cb;
+    margin-right: 15px;
 }
 
-.line li {
-    display: inline-block;
-    background-color: pink;
-}
 
 .links a {
     display: block;
-    width: 160px;
-    padding: 8px 12px;
-    margin-bottom: 8px;
-    background-color: blue;
-    color: white;
+    width: 180px;
+    background: blue;
+    color: #ffffff;
     text-decoration: none;
+    font-family: Arial, sans-serif;
+    padding: 8px 12px;
+    margin-bottom: 5px;
 }
 
-.blocks {
-    margin-top: 20px;
-    margin-bottom: 20px;
-}
 
+.blocks { 
+    margin-top: 25px;
+}
 .blocks div {
-    display: inline;
-    padding: 15px 20px;
-    background-color: red;
-    color: black;
+    display: inline; /* строчный*/
+    background: red;
+    padding: 10px 15px;
+    margin-right: 15px;
 }
-
 .blocks .non {
     display: none;
 }
 
-.links-markers {
-    margin-top: 20px;
-    margin-bottom: 25px;
-    padding: 10px 15px 10px 30px;
-    width: 150px;
-    background-color: black;
-}
 
+.links-markers {
+    margin-top: 30px;
+    background: #000000;
+    width: 160px;
+    padding: 10px 15px;
+}
 .links-markers a {
     display: list-item;
-    margin-top: 8px;
-    color: white;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 4px 0;
 }
 
-.links-markers a:first-child {
-    margin-top: 0;
+.post1, .post2 {
+    background: #930303;
+    color: #ffffff;
+    padding: 12px;
+    margin-top: 20px;
+    width: 650px;
+    overflow: hidden;
 }
-
-.image {
+.post1 h2, .post2 h2 {
+    margin: 0 0 8px 0;
+}
+.post1 .image, .post2 .image {
     width: 110px;
-    height: 85px;
-    border: 2px dashed red;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-    background-image: url("img/weather-sun.jpg");
+    height: 90px;
+    background: #ffffff url("img/weather-sun.jpg") center / contain no-repeat;
 }
-
 .post1 .image {
     float: left;
-    margin: 0 15px 10px 0;
+    margin: 0 15px 5px 0;
 }
-
 .post2 .image {
     float: right;
-    margin: 0 0 10px 15px;
+    margin: 0 0 5px 15px;
 }
 
-.post1,
-.post2 {
-    background-color: #930303;
-    color: white;
-    padding: 15px;
-    margin-bottom: 20px;
-    overflow: hidden; 
-}
-
-.post1 h2,
-.post2 h2 {
-    margin-top: 0;
-}
 
 .weather {
-    width: 540px;
+    width: 460px;
     margin-top: 25px;
-    overflow: hidden;
-    font-family: Arial, sans-serif;
+    overflow: hidden; /*обрезает всё содержимое элемента, которое выходит за пределы его блока*/
 }
-
-.weather-day {
-    width: 33.333%;
-    box-sizing: border-box;
+.weather .day {
+    width: 150px;
+    float: left;
+    margin-right: 5px;
     text-align: center;
-    border-right: 2px solid white;
 }
-
-.weather-day:last-child {
-    border-right: none;
-}
-
-.weather-day:nth-child(1) {
-    float: left;
-}
-
-.weather-day:nth-child(2) {
-    float: left;
-}
-
-.weather-day:nth-child(3) {
+.weather .day:last-child {
     float: right;
+    margin-right: 0;
 }
-
-.weather-date {
-    background-color: #008eb0;
-    color: white;
+.weather .date {
+    background: #0039b397;
+    color: #ffffff;
+    font-size: 20px;
     padding: 6px 0;
-    font-size: 18px;
 }
-
-.weather-icon {
-    height: 90px;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-    margin: 10px auto;
+.weather img {
+    width: 100%;
+    height: 100px;
+    object-fit: contain; /*вписаться целиком внутрь своего контейнера*/
+    display: block;
+    margin: 5px 0;
 }
-
-.weather-day:nth-child(1) .weather-icon {
-    background-image: url("img/weather-sun.jpg");
-}
-
-.weather-day:nth-child(2) .weather-icon {
-    background-image: url("img/weather-snow.jpg");
-}
-
-.weather-day:nth-child(3) .weather-icon {
-    background-image: url("img/weather-blizzard.jpg");
-}
-
-.weather-temp {
-    font-size: 24px;
-    padding-bottom: 10px;
+.weather .temp {
+    font-size: 26px;
 }

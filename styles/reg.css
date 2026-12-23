@@ -3,13 +3,16 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 20%;
     margin: 0 auto; 
     background-color: rgb(189, 160, 123);
     margin-top:10px;
     padding-bottom: 10px;
     border-bottom: 2px solid rgba(94, 12, 12);
     border-radius: 5px;
+    box-sizing: border-box;
+    width: 92%;     
+    max-width: 400px;     
+    
 }
 
 .input {
@@ -18,16 +21,19 @@
     display: flex;
     flex-direction: column;
     align-items: center; 
+    width: 100%;
+    max-width: 340px;
 }
 
 .input h1 {
     text-align: center;
+    font-size:medium;
 }
 
 input {
     box-sizing: border-box; 
-    width: 220px;
     padding: 10px;
+    width: 100%;
 }
 
 p {
@@ -41,7 +47,7 @@ p {
     align-items: center; 
     justify-content: space-between;
     gap: 10px;
-    width: 220px;
+    width: 100%;
 }
 
 .obr {

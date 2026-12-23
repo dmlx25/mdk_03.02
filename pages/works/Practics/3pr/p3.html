@@ -14,15 +14,15 @@
         }
         table {
             width: 720px;
-            border-collapse: collapse;
-            table-layout: fixed;
+            border-collapse: collapse; /*Склеивает соседние рамки ячеек в одну общую линию вместо двойных рамок с зазором.*/
+            table-layout: fixed; /*Делает ширину столбцов предсказуемой и жёсткой, чтоб браузер быстрее думал*/ 
         }
         td {
             border: 1px solid #000000;
             padding: 6px 8px;
-            vertical-align: top;
+            vertical-align: top; /* для строчных выравнивание*/
             font-size: 14px;
-            line-height: 1.25;
+            line-height: 1.25; /*высота строчки */
         }
         ul {
             margin: 0;

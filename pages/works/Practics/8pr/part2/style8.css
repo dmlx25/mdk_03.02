@@ -1,7 +1,7 @@
 /* Изолируем box-sizing только для блока практической работы */
 .page,
 .page * {
-  box-sizing: border-box;
+  box-sizing: border-box;  /* заставляет браузер считать заданные width и height итоговым размером блока вместе с padding и border */
 }
 
 .page {
@@ -33,7 +33,7 @@
 }
 
 .page .content {
-  flex: none;
+  flex: none; /*  Оно запрещает flex-элементу и растягиваться, и сжиматься*/
   padding: 0;
   border-bottom: none;
 }
@@ -53,7 +53,7 @@
 }
 
 .logomark {
-  display: inline-flex;
+  display: inline-flex; /* делает элемент flex-контейнером, который встраивается в поток как строчный */
   align-items: center;
   justify-content: center;
   width: 34px;
@@ -67,12 +67,11 @@
 .sitename {
   font-family: 'Roboto', sans-serif;
   font-size: 22px;
-  font-weight: 700;
   color: #111111;
 }
 
 .menulist{
-  list-style: none;
+  list-style: none; /* чтоб точек не было списка*/
   margin: 0;
   padding: 0;
   display: flex;
@@ -81,7 +80,7 @@
 }
 
 .page .menu_link {
-  display: inline-block;
+  display: inline-block; /*типо бокс, но флекс*/
   padding: 6px 12px;
   font-family: 'Roboto', sans-serif;
   font-size: 14px;
@@ -120,7 +119,7 @@
 }
 
 .cardimg {
-  float: left;
+  float: left; /* картинка возле текста прям жеск*/
   width: 220px;
   height: auto;
   margin: 2px 14px 8px 0;

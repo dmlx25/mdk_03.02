@@ -1,85 +1,85 @@
 /* Классы первых 10 абзацев */
-.align-box {
-    text-align: justify;
+.align-box { 
+    text-align: justify;  /* выравнивание по высоте текста */
 }
 
-.indent-box {
+.indent-box { /* отступ */
     text-indent: 35px;
 }
 
-.line-box {
+.line-box { /* высота строки */
     line-height: 1.8;
 }
 
-.valign-box .va-demo {
-    vertical-align: super;
+.valign-box { /* для строчных выравнивает блочный элемент */
+    vertical-align: super;  
 }
 
-.word-box {
-    word-spacing: 10px;
+.word-box { 
+    word-spacing: 10px; /* расстояние между словами */
 }
 
-.letter-box {
+.letter-box { /* расстояние между букв*/
     letter-spacing: 2px;
 }
 
 .space-box {
-    white-space: pre-line;
+    white-space: pre-line; /* пробелы между словами и переносы строк внутри элемента */
 }
 
-.ts-demo {
+.ts-demo { /*  Для изменения величины отступа, получаемого с помощью клавиши ТAB, используется свойство tab-size.*/
     tab-size: 16;
     font-family: inherit;
     margin: 0;
 }
 
-.transform-box {
-    text-transform: capitalize;
+.transform-box { 
+    text-transform: capitalize; /* преобразовать текст в верхний и нижний регистры */
 }
 
 .dir-box {
-    direction: rtl;
+    direction: rtl; /* направление написания текста  */
 }
 
 #bidi-para {
-    direction: rtl;
-    unicode-bidi: bidi-override;
+    direction: rtl; 
+    unicode-bidi: bidi-override; /* Свойство используется вместе со свойством direction для поддержки написания слов в двунаправленном тексте. Не наследуется. */
 }
 
 #deco-para {
-    text-decoration: underline;
+    text-decoration: underline; /* линия под текстом*/
 }
 
 #quotes-para {
-    quotes: '«' '»';
+    quotes: '«' '»';  /*кавычек, используемых в документе для вложенных цитат  */
 }
 
-#family-para {
-    font-family: "Times New Roman", Georgia, serif;
+#family-para { 
+    font-family: "Times New Roman", Georgia, serif; /* шрифт */
 }
 
-#style-para {
+#style-para { /* начертания шрифта   */
     font-style: italic;
 }
 
-#variant-para {
-    font-variant: small-caps;
+#variant-para { 
+    font-variant: small-caps; /*  выводить шрифт малыми заглавными буквами */
 }
 
 #weight-para {
-    font-weight: bold;
+    font-weight: bold; /* жирный текст, насыщенность шритфта */
 }
 
 #size-para {
-    font-size: 20px;
+    font-size: 20px; /* размер  */
 }
 
 #color-para {
-    color: #2e7d32;
+    color: #2e7d32; /* цвет */
 }
 
 #font-para {
-    font: italic bold 16px/1.5 Georgia, serif;
+    font: italic bold 16px/1.5 Georgia, serif; /* шрифт со всеми настройками */
 }
 
 #extra-para {
