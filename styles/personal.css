@@ -20,6 +20,8 @@
     width: 30%;
     overflow-wrap: break-word;
     box-sizing: border-box;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.9);
+
 
 }
 .pers {
@@ -27,6 +29,7 @@
     align-items: center;    
     gap: 5px;              
     padding: 20px;
+    
 }
 .text{
   
@@ -35,9 +38,50 @@
   text-decoration: none;
   transition: 0.4s ease; 
   font-size: 20px;
+  
 }
 .text:hover{
   
   color: rgb(0, 0, 0);
   text-shadow: 0 0 0 10px;
+}
+.music{
+    text-align: center;
+    border-radius: 8px;
+    transition: .2s linear;
+    background:none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(94, 12, 12);
+    text-decoration: none;
+    width: 10%;
+    margin: auto;
+    overflow: hidden;
+    padding: 30px;
+}
+.music video {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+}
+marquee{
+  width: 60%;
+}
+button{
+  background-color: rgb(94, 12, 12);
+  width: 150px;
+  height: 50px;
+  color: rgb(189, 160, 123);
+  border: 0;
+  border-bottom: 3px solid black ;
+  border-radius: 2px;
+  transition: transform 0.5s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+button:hover{
+  border-bottom: solid 3px blue;
+  transform: scale(1.05); 
+  box-shadow: 0 6px 12px rgba(79, 70, 229, 0.35);
+    }
+dialog{
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  padding: 20px;
 }

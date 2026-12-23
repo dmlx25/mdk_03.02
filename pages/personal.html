@@ -37,8 +37,42 @@
             <p class="text">От обучения хочется получить практичекие знания, которые я смогу применять в жизни, для различных целей.</p>
             <hr>
             <p class="text">Я увлекаюсь видеоиграми(CS2, GTA, RDR2, more), после пар работаю и в свободное время гуляю с друзьями.</p>
+            
         </div>
+       
+
     </div>
+     <div class="music">
+        <dialog id="myDialog"> <!-- JS сделан через нейронку- ДА, но мне было интересно, собственно как это все работает-->
+ <marquee> тут я решил протестить теги из 14-15 практики.</marquee>
+             <audio controls preload="metadata" muted>
+            <source src="../source/samim.mp3" type="audio/mpeg">
+            </audio>
+            <video class="vidos" width="100%" muted loop autoplay poster="preview.jpg" preload="metadata">
+                <source src="../source/Download.mp4" type="video/mp4" />
+                </video>
+  <button id="closeBtn">Закрыть</button>
+</dialog>
+
+<button id="openBtn">Открыть окно</button>
+
+<script>
+  const dialog = document.getElementById('myDialog');
+  const openBtn = document.getElementById('openBtn');
+  const closeBtn = document.getElementById('closeBtn');
+
+  // Открытие как модального окна (с затемнением фона)
+  openBtn.addEventListener('click', () => {
+    dialog.showModal();
+  });
+
+  // Закрытие окна
+  closeBtn.addEventListener('click', () => {
+    dialog.close();
+  });
+</script>
+           
+        </div>
 </main>
 <Footer>
     <div class="footermain">

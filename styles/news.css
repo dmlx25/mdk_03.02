@@ -42,7 +42,7 @@
 }
 
 .buttonnews:hover {
-    box-shadow: 0 0 0 2px rgb(0, 0, 0), 0 0 0 4px rgba(189, 160, 123, 0.479);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .buttonnews{
@@ -53,6 +53,8 @@
     display:block;
     background-color: rgba(211, 200, 200, 0.589);
     border-radius: 8px;
+    transition: box-shadow 0.25s ease;
+
 }
 .buttonnews a {
     display: flex;

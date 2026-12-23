@@ -150,15 +150,16 @@ main {
   align-items: center;
   display: flex;
   justify-content: center;
+  border:0;
 }
 
 .button:hover {
-  box-shadow: 0 0 0 2px rgb(0, 0, 0), 0 0 0 4px rgba(189, 160, 123, 0.479);
+  box-shadow: 0 0 0 4px rgba(189, 160, 123, 0.479);
+  transform: scale(0.95);
 }
 
 .button.active {
   background: rgb(238, 201, 153);
-  box-shadow: 0 0 0 2px rgb(0, 0, 0);
   font-weight: bold;
 }
 
@@ -227,13 +228,13 @@ a {
   border-radius: 12px;
   background-color: rgb(189, 160, 123);
   color: rgb(94, 12, 12);
-  border: 2px solid rgba(94, 12, 12, 0.25);
+  border-bottom: 2px solid rgba(94, 12, 12, 0.25);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
   transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
 
 .workcard:hover {
-  transform: translateY(-4px);
+  transform: scale(1.1);
   background-color: rgb(206, 177, 139);
   box-shadow: 0 8px 18px rgba(94, 12, 12, 0.2);
 }
