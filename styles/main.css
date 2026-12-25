@@ -145,8 +145,8 @@ main {
   color: rgba(94, 12, 12);
   text-decoration: none;
   padding: 10px 10px;
-  width: 120px;
-  height: 50px;
+  width: 90px;
+  height: 40px;
   align-items: center;
   display: flex;
   justify-content: center;
@@ -166,6 +166,7 @@ main {
 a {
   text-decoration: none;
   color: rgba(94, 12, 12);
+  font-size:14px;
 }
 
 .buttonwork {
