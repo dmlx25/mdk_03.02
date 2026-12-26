@@ -67,3 +67,5 @@ p {
     max-width: 400px;  
     max-height: 80px;
 }
+.dismiss-toggle { display: none; }
+.dismiss-toggle:checked + details { display: none; }

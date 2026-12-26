@@ -156,6 +156,7 @@ main {
 .button:hover {
   box-shadow: 0 0 0 4px rgba(189, 160, 123, 0.479);
   transform: scale(0.95);
+
 }
 
 .button.active {
